@@ -2,7 +2,7 @@
 
 **Author:** Benjamin Stanley Frohman (ORCID 0009-0006-7068-3718)
 
-**Status:** Technical note / preliminary results. Not a resolution of the Ethereum Foundation Proximity Prize grand challenges.
+Technical note on discrete scaling and proximity bounds for representation geometry.
 
 This repository contains the discrete bridging note that discretizes the quadratic geometric feedback of the Frohmanian Symplectic Tether into a regularizer for representation geometry (ETF / 1/m overlaps), with empirical results and a Lean 4 skeleton.
 
